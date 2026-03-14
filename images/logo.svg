@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 44" width="180" height="44">
+  <defs>
+    <style>@import url('https://fonts.googleapis.com/css2?family=Syne:wght@800&amp;display=swap');</style>
+  </defs>
+  <!-- Minus dash icon -->
+  <rect x="0" y="18" width="22" height="3.5" rx="1.75" fill="#0A0A0A"/>
+  <rect x="0" y="10" width="15" height="3.5" rx="1.75" fill="#09B5C4"/>
+  <rect x="0" y="26" width="10" height="3.5" rx="1.75" fill="#FF4E1E" opacity="0.7"/>
+  <!-- Text -->
+  <text x="30" y="30" font-family="'Syne','Arial',sans-serif" font-weight="800" font-size="22" fill="#0A0A0A" letter-spacing="-0.5">MINUS</text>
+  <text x="31" y="42" font-family="'Syne','Arial',sans-serif" font-weight="600" font-size="8.5" fill="#09B5C4" letter-spacing="4">GROCERY</text>
+</svg>

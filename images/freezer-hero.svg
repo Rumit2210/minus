@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 620" width="560" height="620">
+  <defs>
+    <linearGradient id="body" x1="0%" y1="0%" x2="8%" y2="100%">
+      <stop offset="0%" stop-color="#E8F8FA"/>
+      <stop offset="100%" stop-color="#C8EEF5"/>
+    </linearGradient>
+    <linearGradient id="door" x1="0%" y1="0%" x2="10%" y2="100%">
+      <stop offset="0%" stop-color="#F0FBFD"/>
+      <stop offset="100%" stop-color="#D6F0F5"/>
+    </linearGradient>
+    <linearGradient id="shelf" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BDE4EC"/>
+      <stop offset="100%" stop-color="#A5D8E2"/>
+    </linearGradient>
+    <linearGradient id="p1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09B5C4"/>
+      <stop offset="100%" stop-color="#0693A0"/>
+    </linearGradient>
+    <linearGradient id="p2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF4E1E"/>
+      <stop offset="100%" stop-color="#D93E10"/>
+    </linearGradient>
+    <linearGradient id="p3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8C155"/>
+      <stop offset="100%" stop-color="#C9A430"/>
+    </linearGradient>
+    <linearGradient id="p4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D2D2D"/>
+      <stop offset="100%" stop-color="#1A1A1A"/>
+    </linearGradient>
+    <linearGradient id="p5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6EC5A3"/>
+      <stop offset="100%" stop-color="#4EA882"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-5%" width="120%" height="115%">
+      <feDropShadow dx="0" dy="12" stdDeviation="20" flood-color="#09B5C4" flood-opacity="0.12"/>
+    </filter>
+    <filter id="softshadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Shadow under freezer -->
+  <ellipse cx="280" cy="600" rx="200" ry="14" fill="#09B5C4" opacity="0.08"/>
+
+  <!-- Freezer outer body -->
+  <rect x="60" y="40" width="440" height="540" rx="20" fill="url(#body)" filter="url(#shadow)"/>
+
+  <!-- Freezer top panel -->
+  <rect x="60" y="40" width="440" height="68" rx="20" fill="#D0EFF5"/>
+  <rect x="60" y="88" width="440" height="20" rx="0" fill="#C8EEF5"/>
+
+  <!-- Display panel -->
+  <rect x="180" y="56" width="200" height="32" rx="8" fill="#0A0A0A" opacity="0.08"/>
+  <circle cx="210" cy="72" r="6" fill="#09B5C4" opacity="0.7"/>
+  <circle cx="230" cy="72" r="6" fill="#6EC5A3" opacity="0.7"/>
+  <circle cx="250" cy="72" r="6" fill="#E8C155" opacity="0.5"/>
+  <rect x="268" y="66" width="80" height="12" rx="3" fill="#09B5C4" opacity="0.3"/>
+
+  <!-- Temp display -->
+  <rect x="84" y="52" width="72" height="32" rx="6" fill="#0A0A0A" opacity="0.06"/>
+  <text x="120" y="74" text-anchor="middle" font-family="'Courier New',monospace" font-size="14" font-weight="700" fill="#09B5C4">-18°C</text>
+
+  <!-- Glass door area -->
+  <rect x="80" y="108" width="400" height="452" rx="12" fill="url(#door)" opacity="0.9"/>
+
+  <!-- Door frame -->
+  <rect x="80" y="108" width="400" height="452" rx="12" fill="none" stroke="#B8DDE6" stroke-width="3"/>
+
+  <!-- Center divider -->
+  <rect x="277" y="108" width="6" height="452" fill="#B8DDE6" opacity="0.8"/>
+
+  <!-- SHELF 1 — top -->
+  <rect x="92" y="185" width="182" height="9" rx="4" fill="url(#shelf)"/>
+  <rect x="286" y="185" width="182" height="9" rx="4" fill="url(#shelf)"/>
+
+  <!-- SHELF 2 -->
+  <rect x="92" y="305" width="182" height="9" rx="4" fill="url(#shelf)"/>
+  <rect x="286" y="305" width="182" height="9" rx="4" fill="url(#shelf)"/>
+
+  <!-- SHELF 3 -->
+  <rect x="92" y="420" width="182" height="9" rx="4" fill="url(#shelf)"/>
+  <rect x="286" y="420" width="182" height="9" rx="4" fill="url(#shelf)"/>
+
+  <!-- ── LEFT SIDE PRODUCTS ── -->
+
+  <!-- Row 1 left -->
+  <rect x="100" y="120" width="52" height="64" rx="8" fill="url(#p1)" filter="url(#softshadow)"/>
+  <rect x="108" y="132" width="36" height="6" rx="3" fill="white" opacity="0.9"/>
+  <rect x="108" y="142" width="26" height="4" rx="2" fill="white" opacity="0.5"/>
+  <rect x="108" y="150" width="30" height="4" rx="2" fill="white" opacity="0.4"/>
+  <text x="126" y="178" text-anchor="middle" font-family="sans-serif" font-size="18">🧊</text>
+
+  <rect x="160" y="118" width="56" height="66" rx="8" fill="url(#p2)" filter="url(#softshadow)"/>
+  <rect x="168" y="130" width="40" height="6" rx="3" fill="white" opacity="0.9"/>
+  <rect x="168" y="140" width="28" height="4" rx="2" fill="white" opacity="0.5"/>
+  <text x="188" y="178" text-anchor="middle" font-family="sans-serif" font-size="18">🍗</text>
+
+  <rect x="222" y="122" width="48" height="62" rx="8" fill="url(#p5)" filter="url(#softshadow)"/>
+  <rect x="230" y="133" width="32" height="6" rx="3" fill="white" opacity="0.9"/>
+  <rect x="230" y="143" width="22" height="4" rx="2" fill="white" opacity="0.5"/>
+  <text x="246" y="178" text-anchor="middle" font-family="sans-serif" font-size="18">🥦</text>
+
+  <!-- Row 2 left -->
+  <rect x="96" y="200" width="60" height="100" rx="8" fill="url(#p3)" filter="url(#softshadow)"/>
+  <rect x="104" y="214" width="44" height="7" rx="3" fill="white" opacity="0.9"/>
+  <rect x="104" y="225" width="34" height="4" rx="2" fill="white" opacity="0.5"/>
+  <rect x="104" y="232" width="28" height="4" rx="2" fill="white" opacity="0.4"/>
+  <text x="126" y="292" text-anchor="middle" font-family="sans-serif" font-size="22">🎁</text>
+
+  <rect x="164" y="198" width="54" height="102" rx="8" fill="url(#p4)" filter="url(#softshadow)"/>
+  <rect x="172" y="213" width="38" height="7" rx="3" fill="white" opacity="0.7"/>
+  <rect x="172" y="224" width="28" height="4" rx="2" fill="white" opacity="0.4"/>
+  <text x="191" y="292" text-anchor="middle" font-family="sans-serif" font-size="22">🍫</text>
+
+  <rect x="224" y="202" width="50" height="98" rx="8" fill="url(#p1)" filter="url(#softshadow)" opacity="0.85"/>
+  <rect x="232" y="216" width="34" height="6" rx="3" fill="white" opacity="0.9"/>
+  <text x="249" y="292" text-anchor="middle" font-family="sans-serif" font-size="22">🥤</text>
+
+  <!-- Row 3 left -->
+  <rect x="98" y="320" width="56" height="94" rx="8" fill="url(#p5)" filter="url(#softshadow)"/>
+  <rect x="106" y="334" width="40" height="6" rx="3" fill="white" opacity="0.9"/>
+  <text x="126" y="408" text-anchor="middle" font-family="sans-serif" font-size="22">🧀</text>
+
+  <rect x="160" y="318" width="60" height="96" rx="8" fill="url(#p2)" filter="url(#softshadow)"/>
+  <rect x="168" y="332" width="44" height="6" rx="3" fill="white" opacity="0.9"/>
+  <text x="190" y="408" text-anchor="middle" font-family="sans-serif" font-size="22">🍱</text>
+
+  <rect x="226" y="322" width="46" height="92" rx="8" fill="url(#p3)" filter="url(#softshadow)"/>
+  <rect x="234" y="336" width="30" height="6" rx="3" fill="white" opacity="0.9"/>
+  <text x="249" y="408" text-anchor="middle" font-family="sans-serif" font-size="22">🥩</text>
+
+  <!-- Row 4 left -->
+  <rect x="100" y="436" width="50" height="80" rx="8" fill="url(#p1)" filter="url(#softshadow)"/>
+  <text x="125" y="488" text-anchor="middle" font-family="sans-serif" font-size="22">🍦</text>
+  <rect x="156" y="436" width="58" height="80" rx="8" fill="url(#p3)" filter="url(#softshadow)"/>
+  <text x="185" y="488" text-anchor="middle" font-family="sans-serif" font-size="22">🥐</text>
+  <rect x="220" y="436" width="50" height="80" rx="8" fill="url(#p4)" filter="url(#softshadow)"/>
+  <text x="245" y="488" text-anchor="middle" font-family="sans-serif" font-size="22">🧃</text>
+
+  <!-- ── RIGHT SIDE PRODUCTS ── -->
+
+  <!-- Row 1 right -->
+  <rect x="292" y="120" width="56" height="64" rx="8" fill="url(#p2)" filter="url(#softshadow)"/>
+  <rect x="300" y="132" width="40" height="6" rx="3" fill="white" opacity="0.9"/>
+  <text x="320" y="178" text-anchor="middle" font-family="sans-serif" font-size="18">🍕</text>
+
+  <rect x="354" y="116" width="52" height="68" rx="8" fill="url(#p3)" filter="url(#softshadow)"/>
+  <rect x="362" y="128" width="36" height="6" rx="3" fill="white" opacity="0.9"/>
+  <text x="380" y="178" text-anchor="middle" font-family="sans-serif" font-size="18">🌽</text>
+
+  <rect x="412" y="120" width="54" height="64" rx="8" fill="url(#p5)" filter="url(#softshadow)"/>
+  <rect x="420" y="132" width="38" height="6" rx="3" fill="white" opacity="0.9"/>
+  <text x="439" y="178" text-anchor="middle" font-family="sans-serif" font-size="18">🫑</text>
+
+  <!-- Row 2 right -->
+  <rect x="290" y="200" width="62" height="100" rx="8" fill="url(#p1)" filter="url(#softshadow)"/>
+  <rect x="298" y="214" width="46" height="7" rx="3" fill="white" opacity="0.9"/>
+  <text x="321" y="292" text-anchor="middle" font-family="sans-serif" font-size="22">🥛</text>
+
+  <rect x="358" y="196" width="54" height="104" rx="8" fill="url(#p4)" filter="url(#softshadow)"/>
+  <rect x="366" y="210" width="38" height="7" rx="3" fill="white" opacity="0.7"/>
+  <text x="385" y="292" text-anchor="middle" font-family="sans-serif" font-size="22">🍷</text>
+
+  <rect x="418" y="200" width="50" height="100" rx="8" fill="url(#p2)" filter="url(#softshadow)" opacity="0.9"/>
+  <text x="443" y="292" text-anchor="middle" font-family="sans-serif" font-size="22">🌶️</text>
+
+  <!-- Row 3 right -->
+  <rect x="292" y="320" width="58" height="94" rx="8" fill="url(#p3)" filter="url(#softshadow)"/>
+  <text x="321" y="408" text-anchor="middle" font-family="sans-serif" font-size="22">🍣</text>
+
+  <rect x="356" y="316" width="56" height="98" rx="8" fill="url(#p5)" filter="url(#softshadow)"/>
+  <text x="384" y="408" text-anchor="middle" font-family="sans-serif" font-size="22">🥗</text>
+
+  <rect x="418" y="320" width="50" height="94" rx="8" fill="url(#p1)" filter="url(#softshadow)" opacity="0.8"/>
+  <text x="443" y="408" text-anchor="middle" font-family="sans-serif" font-size="22">🍤</text>
+
+  <!-- Row 4 right -->
+  <rect x="292" y="436" width="54" height="80" rx="8" fill="url(#p2)" filter="url(#softshadow)"/>
+  <text x="319" y="488" text-anchor="middle" font-family="sans-serif" font-size="22">🧆</text>
+  <rect x="352" y="436" width="60" height="80" rx="8" fill="url(#p1)" filter="url(#softshadow)"/>
+  <text x="382" y="488" text-anchor="middle" font-family="sans-serif" font-size="22">🍧</text>
+  <rect x="418" y="436" width="50" height="80" rx="8" fill="url(#p5)" filter="url(#softshadow)"/>
+  <text x="443" y="488" text-anchor="middle" font-family="sans-serif" font-size="22">🥝</text>
+
+  <!-- Door handles -->
+  <rect x="258" y="340" width="14" height="52" rx="7" fill="#9ECDD8"/>
+  <rect x="288" y="340" width="14" height="52" rx="7" fill="#9ECDD8"/>
+
+  <!-- Glass reflection on door -->
+  <rect x="88" y="115" width="60" height="440" rx="10" fill="white" opacity="0.06"/>
+  <rect x="88" y="115" width="20" height="440" rx="4" fill="white" opacity="0.04"/>
+
+  <!-- Bottom base -->
+  <rect x="60" y="555" width="440" height="30" rx="0 0 20 20" fill="#B8DDE6"/>
+  <rect x="100" y="572" width="100" height="14" rx="4" fill="#A5D0DA"/>
+  <rect x="360" y="572" width="100" height="14" rx="4" fill="#A5D0DA"/>
+
+  <!-- Floating badges -->
+  <g transform="translate(0,-6)">
+    <rect x="16" y="200" width="46" height="46" rx="23" fill="#FF4E1E" filter="url(#softshadow)"/>
+    <text x="39" y="220" text-anchor="middle" font-family="'Syne','Arial',sans-serif" font-size="9" font-weight="800" fill="white">FREE</text>
+    <text x="39" y="232" text-anchor="middle" font-family="'Syne','Arial',sans-serif" font-size="9" font-weight="800" fill="white">DEL.</text>
+  </g>
+
+  <g>
+    <rect x="490" y="260" width="62" height="62" rx="31" fill="#E8C155" filter="url(#softshadow)"/>
+    <text x="521" y="286" text-anchor="middle" font-family="'Syne','Arial',sans-serif" font-size="11" font-weight="800" fill="#0A0A0A">4000</text>
+    <text x="521" y="300" text-anchor="middle" font-family="'Syne','Arial',sans-serif" font-size="9" font-weight="700" fill="#0A0A0A">items+</text>
+  </g>
+
+  <!-- Snowflakes -->
+  <text x="26" y="120" font-size="16" fill="#09B5C4" opacity="0.35">❄</text>
+  <text x="508" y="150" font-size="12" fill="#09B5C4" opacity="0.3">❄</text>
+  <text x="18" y="460" font-size="10" fill="#09B5C4" opacity="0.25">❄</text>
+  <text x="516" y="490" font-size="14" fill="#09B5C4" opacity="0.3">❄</text>
+</svg>

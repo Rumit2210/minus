@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Minus Grocery — Gujarat's finest frozen & gourmet store. 4000+ products. Free delivery in Anand, V.V. Nagar & Vadodara."/>
+  <title>Minus Grocery — Gujarat's Finest Gourmet & Frozen Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,600;12..96,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230A0A0A'/><rect x='7' y='14' width='18' height='4' rx='2' fill='%2309B5C4'/></svg>">
+</head>
+<body>
+
+<!-- ──────────────────────────────────────────────────
+     CUSTOM CURSOR
+────────────────────────────────────────────────── -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- ──────────────────────────────────────────────────
+     PRELOADER
+────────────────────────────────────────────────── -->
+<div id="preloader">
+  <div class="preloader-inner">
+    <div class="preloader-word">
+      <span class="preloader-letter filled">M</span>
+      <span class="preloader-letter">I</span>
+      <span class="preloader-letter">N</span>
+      <span class="preloader-letter">U</span>
+      <span class="preloader-letter">S</span>
+    </div>
+    <div class="preloader-bar" style="width:200px;margin:1.5rem auto 0;">
+      <div class="preloader-progress"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ──────────────────────────────────────────────────
+     NAVIGATION
+────────────────────────────────────────────────── -->
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo">
+      <img src="images/logo.svg" alt="Minus Grocery" width="150" height="44"/>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#locations">Stores</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="tel:+917698997000" class="nav-call">
+        <span class="nav-call-dot"></span>
+        76989 97000
+      </a>
+      <button class="nav-hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile nav -->
+<nav class="mobile-nav">
+  <a href="#home">Home</a>
+  <a href="#why">Why Us</a>
+  <a href="#products">Products</a>
+  <a href="#about">About</a>
+  <a href="#locations">Stores</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<!-- ──────────────────────────────────────────────────
+     HERO
+────────────────────────────────────────────────── -->
+<section id="home" class="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow" data-reveal>
+      <span class="hero-eyebrow-badge">Gujarat's #1 Frozen Store</span>
+      <span class="hero-eyebrow-line"></span>
+    </div>
+
+    <h1 class="hero-title">
+      <span class="line-wrap" data-reveal data-delay="1">
+        <span class="line-inner">Your Gourmet</span>
+      </span>
+      <span class="line-wrap" data-reveal data-delay="2">
+        <span class="line-inner t-teal">Universe,</span>
+      </span>
+      <span class="line-wrap" data-reveal data-delay="3">
+        <span class="line-inner t-outline">Delivered.</span>
+      </span>
+    </h1>
+
+    <p class="hero-desc" data-reveal data-delay="3">
+      4,000+ premium frozen foods, exotic imports, artisan gift hampers
+      and gourmet delicacies — free delivery across Anand, V.V.Nagar
+      &amp; Vadodara.
+    </p>
+
+    <div class="hero-actions" data-reveal data-delay="4">
+      <a href="tel:+917698997000" class="btn-cta btn-cta-primary">
+        📞 Call to Order
+      </a>
+      <a href="#products" class="btn-cta btn-cta-ghost">
+        Explore Products →
+      </a>
+    </div>
+
+    <div class="hero-stats" data-reveal data-delay="5">
+      <div>
+        <div class="hero-stat-n">
+          <span data-count="4000" data-suffix="+">4000+</span>
+        </div>
+        <div class="hero-stat-l">Products</div>
+      </div>
+      <div>
+        <div class="hero-stat-n">
+          <span data-count="150" data-suffix="+">150+</span>
+        </div>
+        <div class="hero-stat-l">Brands</div>
+      </div>
+      <div>
+        <div class="hero-stat-n">
+          <span data-count="3" data-suffix="">3</span>
+        </div>
+        <div class="hero-stat-l">Locations</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right" data-reveal="right">
+    <img src="images/freezer-hero.svg" alt="Premium Frozen & Gourmet Store"/>
+  </div>
+</section>
+
+<!-- ──────────────────────────────────────────────────
+     TICKER
+────────────────────────────────────────────────── -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span class="ticker-item highlight">Frozen Foods<span class="sep"></span></span>
+    <span class="ticker-item">Gift Hampers<span class="sep"></span></span>
+    <span class="ticker-item">Premium Beverages<span class="sep"></span></span>
+    <span class="ticker-item highlight">Free Delivery<span class="sep"></span></span>
+    <span class="ticker-item">Exotic Vegetables<span class="sep"></span></span>
+    <span class="ticker-item">Imported Dairy<span class="sep"></span></span>
+    <span class="ticker-item highlight">4000+ Products<span class="sep"></span></span>
+    <span class="ticker-item">Gourmet Snacks<span class="sep"></span></span>
+    <span class="ticker-item">Ready to Eat<span class="sep"></span></span>
+    <span class="ticker-item highlight">Anand &amp; Vadodara<span class="sep"></span></span>
+    <!-- duplicate for seamless loop -->
+    <span class="ticker-item highlight">Frozen Foods<span class="sep"></span></span>
+    <span class="ticker-item">Gift Hampers<span class="sep"></span></span>
+    <span class="ticker-item">Premium Beverages<span class="sep"></span></span>
+    <span class="ticker-item highlight">Free Delivery<span class="sep"></span></span>
+    <span class="ticker-item">Exotic Vegetables<span class="sep"></span></span>
+    <span class="ticker-item">Imported Dairy<span class="sep"></span></span>
+    <span class="ticker-item highlight">4000+ Products<span class="sep"></span></span>
+    <span class="ticker-item">Gourmet Snacks<span class="sep"></span></span>
+    <span class="ticker-item">Ready to Eat<span class="sep"></span></span>
+    <span class="ticker-item highlight">Anand &amp; Vadodara<span class="sep"></span></span>
+  </div>
+</div>
+
+<!-- ──────────────────────────────────────────────────
+     BENTO — WHY CHOOSE US
+────────────────────────────────────────────────── -->
+<section id="why" class="bento section">
+  <div class="container">
+    <div class="bento-header">
+      <h2 class="bento-title" data-reveal>
+        Why every foodie<br>chooses <span>Minus</span>
+      </h2>
+      <p class="bento-subtitle" data-reveal data-delay="2">
+        From a pandemic-era act of generosity to Gujarat's most-loved gourmet destination — here's what makes us different.
+      </p>
+    </div>
+
+    <div class="bento-grid">
+
+      <!-- Cell 1 — Big dark card -->
+      <div class="bento-card bc-1" data-reveal>
+        <div class="bento-card-label">Since 2020</div>
+        <div class="bento-card-number">
+          <span data-count="4000" data-suffix="+">4000+</span>
+        </div>
+        <div class="bento-card-desc">Products from 150+ national and international brands. Everything from imported cheeses to ready-to-eat meals.</div>
+        <div class="bento-card-big-icon">🧊</div>
+      </div>
+
+      <!-- Cell 2 — Teal -->
+      <div class="bento-card bc-2" data-reveal data-delay="1">
+        <span class="bento-card-icon">🚚</span>
+        <div class="bento-card-title">Free Home<br>Delivery</div>
+        <div class="bento-card-desc">Anand · V.V.Nagar · Vadodara</div>
+      </div>
+
+      <!-- Cell 3 — Gold -->
+      <div class="bento-card bc-3" data-reveal data-delay="2">
+        <span class="bento-card-icon">🏆</span>
+        <div class="bento-card-title">Gujarat's<br>#1 Store</div>
+      </div>
+
+      <!-- Cell 4 — White -->
+      <div class="bento-card bc-4" data-reveal data-delay="1">
+        <span class="bento-card-icon">❄️</span>
+        <div class="bento-card-title" style="color:var(--ink);">Cold Chain<br>Excellence</div>
+        <div class="bento-card-desc" style="color:var(--muted);">Strict cold-chain compliance from warehouse to your door.</div>
+      </div>
+
+      <!-- Cell 5 — Orange -->
+      <div class="bento-card bc-5" data-reveal data-delay="2">
+        <span class="bento-card-icon">🌍</span>
+        <div class="bento-card-title">Global<br>Imports</div>
+        <div class="bento-card-desc">Products you simply can't find elsewhere in Gujarat.</div>
+      </div>
+
+      <!-- Cell 6 — Teal light -->
+      <div class="bento-card bc-6" data-reveal data-delay="1">
+        <span class="bento-card-icon">🤝</span>
+        <div class="bento-card-title">Franchise<br>Opportunity</div>
+        <div class="bento-card-desc">Join a proven brand actively expanding across Gujarat.</div>
+      </div>
+
+      <!-- Cell 7 — Dark -->
+      <div class="bento-card bc-7" data-reveal data-delay="2">
+        <span class="bento-card-icon">🎁</span>
+        <div class="bento-card-title">Custom Gift<br>Hampers</div>
+        <div class="bento-card-desc">Festive, corporate, and personal gifting done right.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ──────────────────────────────────────────────────
+     HORIZONTAL PRODUCT CATEGORIES
+────────────────────────────────────────────────── -->
+<section id="products" class="cat-section section">
+  <div class="container">
+    <div class="cat-section-header">
+      <div>
+        <div class="section-tag-line" data-reveal>Our Collections</div>
+        <h2 class="section-big-title" data-reveal data-delay="1">
+          4,000+ reasons<br>to <span>love Minus</span>
+        </h2>
+      </div>
+      <div data-reveal data-delay="2">
+        <div class="drag-hint">
+          <span class="drag-hint-icon">👆</span> Drag to explore
+        </div>
+        <a href="tel:+917698997000" class="btn-cta btn-cta-primary">Order Now</a>
+      </div>
+    </div>
+    <div class="cat-scroll-wrap">
+      <div class="cat-scroll-inner">
+
+        <div class="cat-card">
+          <div class="cat-card-em">🧊</div>
+          <div class="cat-card-name">Frozen Foods</div>
+          <div class="cat-card-count">1200+ items</div>
+          <div class="cat-card-desc">Premium frozen meats, seafood, vegetables, desserts & ready meals from global brands.</div>
+        </div>
+
+        <div class="cat-card">
+          <div class="cat-card-em">🎁</div>
+          <div class="cat-card-name">Gift Hampers</div>
+          <div class="cat-card-count">200+ combos</div>
+          <div class="cat-card-desc">Curated festive & corporate hampers for Diwali, weddings and every special occasion.</div>
+        </div>
+
+        <div class="cat-card">
+          <div class="cat-card-em">🥤</div>
+          <div class="cat-card-name">Beverages</div>
+          <div class="cat-card-count">500+ drinks</div>
+          <div class="cat-card-desc">Imported juices, specialty teas, sparkling water, energy drinks & exclusive imports.</div>
+        </div>
+
+        <div class="cat-card">
+          <div class="cat-card-em">🍱</div>
+          <div class="cat-card-name">Ready to Eat</div>
+          <div class="cat-card-count">400+ options</div>
+          <div class="cat-card-desc">Gourmet meals and snacks — restaurant-quality food ready in minutes.</div>
+        </div>
+
+        <div class="cat-card">
+          <div class="cat-card-em">🥦</div>
+          <div class="cat-card-name">Exotic Vegetables</div>
+          <div class="cat-card-count">150+ varieties</div>
+          <div class="cat-card-desc">Garden-fresh exotic veggies sourced from the finest farms — direct to your kitchen.</div>
+        </div>
+
+        <div class="cat-card">
+          <div class="cat-card-em">🧀</div>
+          <div class="cat-card-name">Dairy & Cheese</div>
+          <div class="cat-card-count">250+ products</div>
+          <div class="cat-card-desc">Imported artisan cheeses, premium butter, cream & specialty dairy.</div>
+        </div>
+
+        <div class="cat-card">
+          <div class="cat-card-em">🍫</div>
+          <div class="cat-card-name">Gourmet Snacks</div>
+          <div class="cat-card-count">600+ snacks</div>
+          <div class="cat-card-desc">Premium chocolates, chips, biscuits, nuts & specialty imported snacks.</div>
+        </div>
+
+        <div class="cat-card">
+          <div class="cat-card-em">🥩</div>
+          <div class="cat-card-name">Meats & Seafood</div>
+          <div class="cat-card-count">180+ cuts</div>
+          <div class="cat-card-desc">Premium frozen chicken, mutton, fish & seafood — hygienically packed.</div>
+        </div>
+
+        <div class="cat-card">
+          <div class="cat-card-em">🌶️</div>
+          <div class="cat-card-name">Sauces & Condiments</div>
+          <div class="cat-card-count">300+ items</div>
+          <div class="cat-card-desc">Imported sauces, dips, spice mixes & specialty condiments from around the world.</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ──────────────────────────────────────────────────
+     ABOUT — DARK SECTION
+────────────────────────────────────────────────── -->
+<section id="about" class="about-section section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text">
+        <div class="about-left-label" data-reveal>Our Story</div>
+        <h2 class="about-big-text" data-reveal data-delay="1">
+          Born from
+          <em>kindness.</em>
+          Built for Gujarat.
+        </h2>
+        <p class="about-body" data-reveal data-delay="2">
+          <strong style="color:rgba(255,255,255,0.9);">Minus Grocery</strong> — a brand of PREHAM RETAILS LLP — was founded during the pandemic while serving the people of Anand. What began as a heartfelt act of generosity grew into Gujarat's most trusted frozen &amp; gourmet destination.
+        </p>
+        <p class="about-body" data-reveal data-delay="2">
+          With 4,000+ products and 150+ national and international brands, our mission is simple: bring the world's finest food experiences to your doorstep — without compromise on freshness, quality, or care.
+        </p>
+        <div class="about-founders" data-reveal data-delay="3">
+          <div class="founder-pill">
+            <div class="founder-avatar c">👨‍⚕️</div>
+            <div>
+              <div class="founder-name">Dr. Chirag Taluja</div>
+              <div class="founder-role">Co-Founder</div>
+            </div>
+          </div>
+          <div class="founder-pill">
+            <div class="founder-avatar k">👨‍💼</div>
+            <div>
+              <div class="founder-name">Kapil Advani</div>
+              <div class="founder-role">Co-Founder</div>
+            </div>
+          </div>
+        </div>
+        <div data-reveal data-delay="4">
+          <a href="tel:+917698997000" class="btn-cta btn-cta-teal">📞 Talk to Us</a>
+        </div>
+      </div>
+
+      <div class="about-right" data-reveal="right">
+        <div class="about-stat-card">
+          <div class="asc-label">Total Products</div>
+          <div class="asc-number">
+            <span data-count="4000" data-suffix="+">4000+</span>
+          </div>
+          <div class="asc-desc">Largest frozen & gourmet range under one roof in Gujarat</div>
+        </div>
+        <div class="about-stat-card">
+          <div class="asc-label">Brand Partners</div>
+          <div class="asc-number-sm">
+            <span data-count="150" data-suffix="+">150+</span>
+          </div>
+          <div class="asc-desc">National &amp; international</div>
+        </div>
+        <div class="about-stat-card">
+          <div class="asc-label">Locations</div>
+          <div class="asc-number-sm">
+            <span data-count="3">3</span>
+          </div>
+          <div class="asc-desc">Anand · V.V.Nagar · Vadodara</div>
+        </div>
+        <div class="about-stat-card">
+          <div class="asc-label">Founded</div>
+          <div class="asc-number-sm" style="font-size:1.8rem;">2020</div>
+          <div class="asc-desc">During pandemic, for the people</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ──────────────────────────────────────────────────
+     BRANDS WE CARRY
+────────────────────────────────────────────────── -->
+<div class="brands-section">
+  <div class="container">
+    <p class="brands-title">Trusted brands we proudly carry</p>
+    <div class="brands-row" data-reveal>
+      <span class="brand-chip featured">McCain</span>
+      <span class="brand-chip featured">HyFun</span>
+      <span class="brand-chip">ITC</span>
+      <span class="brand-chip">Godrej</span>
+      <span class="brand-chip featured">Amul</span>
+      <span class="brand-chip">Mother Dairy</span>
+      <span class="brand-chip">Tropicana</span>
+      <span class="brand-chip">Del Monte</span>
+      <span class="brand-chip">Nestle</span>
+      <span class="brand-chip">Haldirams</span>
+      <span class="brand-chip">Druk</span>
+      <span class="brand-chip">Keventer</span>
+      <span class="brand-chip">+ 138 More →</span>
+    </div>
+  </div>
+</div>
+
+<!-- ──────────────────────────────────────────────────
+     DELIVERY — ORANGE SECTION
+────────────────────────────────────────────────── -->
+<section id="delivery" class="delivery-section">
+  <div class="container">
+    <div class="delivery-inner">
+      <div class="delivery-text">
+        <div class="delivery-tag" data-reveal>Free Delivery</div>
+        <h2 class="delivery-headline" data-reveal data-delay="1">
+          Premium Taste,
+          <em>Zero Delivery Fee.</em>
+        </h2>
+        <div class="delivery-zones" data-reveal data-delay="2">
+          <span class="zone-pill"><span class="zone-pill-dot"></span>Anand</span>
+          <span class="zone-pill"><span class="zone-pill-dot"></span>V.V. Nagar</span>
+          <span class="zone-pill"><span class="zone-pill-dot"></span>Vadodara</span>
+          <span class="zone-pill"><span class="zone-pill-dot"></span>Cold Packed</span>
+        </div>
+        <div data-reveal data-delay="3">
+          <a href="tel:+917698997000" class="btn-cta" style="background:var(--white);color:var(--orange);font-weight:800;">
+            📞 Order Now — 76989 97000
+          </a>
+        </div>
+      </div>
+
+      <div class="delivery-right" data-reveal="right">
+        <div class="delivery-feature">
+          <div class="delivery-feature-icon">🧊</div>
+          <div>
+            <div class="delivery-feature-title">Cold Chain Delivery</div>
+            <div class="delivery-feature-desc">Every frozen item delivered at the right temperature — always.</div>
+          </div>
+        </div>
+        <div class="delivery-feature">
+          <div class="delivery-feature-icon">⚡</div>
+          <div>
+            <div class="delivery-feature-title">Same-Day Dispatch</div>
+            <div class="delivery-feature-desc">Order before 6 PM and get it the same day in most areas.</div>
+          </div>
+        </div>
+        <div class="delivery-feature">
+          <div class="delivery-feature-icon">📦</div>
+          <div>
+            <div class="delivery-feature-title">Secure Packaging</div>
+            <div class="delivery-feature-desc">Insulated packing ensures products arrive in perfect condition.</div>
+          </div>
+        </div>
+        <div class="delivery-feature">
+          <div class="delivery-feature-icon">💯</div>
+          <div>
+            <div class="delivery-feature-title">No Minimum Order</div>
+            <div class="delivery-feature-desc">Free delivery on every order — no minimum threshold.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ──────────────────────────────────────────────────
+     LOCATIONS
+────────────────────────────────────────────────── -->
+<section id="locations" class="locations-section section">
+  <div class="container">
+    <div class="locations-header">
+      <div class="section-tag-line" data-reveal>Find Us</div>
+      <h2 class="section-big-title" data-reveal data-delay="1">
+        Three stores,<br>one <span>extraordinary</span> experience
+      </h2>
+    </div>
+
+    <div class="locations-grid">
+
+      <div class="loc-card" data-reveal data-delay="1">
+        <div class="loc-card-top">
+          <span class="loc-badge flagship">Flagship</span>
+          <span class="loc-dot"></span>
+        </div>
+        <div class="loc-city">Anand</div>
+        <div class="loc-address">
+          GF-5, Krishna Aaron Complex,<br>
+          Opp. New Sanket India, B/h Iris Hospital,<br>
+          Rajmarg Road, Anand — 388001
+        </div>
+        <div style="font-size:0.78rem;color:var(--muted);margin-bottom:1.2rem;">🕐 Daily 9 AM – 9 PM</div>
+        <a href="tel:+917698997000" class="loc-phone">📞 +91 76989 97000 →</a>
+      </div>
+
+      <div class="loc-card" data-reveal data-delay="2">
+        <div class="loc-card-top">
+          <span class="loc-badge">V.V. Nagar</span>
+          <span class="loc-dot"></span>
+        </div>
+        <div class="loc-city">Vidhyanagar</div>
+        <div class="loc-address">
+          G7-8, Shreeji Darshan Complex,<br>
+          Karamsad Cross Road, Near ISKCON Temple,<br>
+          Vallabh Vidyanagar — 388120
+        </div>
+        <div style="font-size:0.78rem;color:var(--muted);margin-bottom:1.2rem;">🕐 Daily 9 AM – 9 PM</div>
+        <a href="tel:+917574897000" class="loc-phone">📞 +91 75748 97000 →</a>
+      </div>
+
+      <div class="loc-card" data-reveal data-delay="3">
+        <div class="loc-card-top">
+          <span class="loc-badge">Vadodara</span>
+          <span class="loc-dot"></span>
+        </div>
+        <div class="loc-city">Vadodara</div>
+        <div class="loc-address">
+          Sarva Signature Complex,<br>
+          Beside Kotak Bank, Nr. Nilamber Trump,<br>
+          Gotri–Vasna Road, Vadodara — 390012
+        </div>
+        <div style="font-size:0.78rem;color:var(--muted);margin-bottom:1.2rem;">🕐 Daily 9 AM – 9 PM</div>
+        <a href="tel:+917874997000" class="loc-phone">📞 +91 78749 97000 →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ──────────────────────────────────────────────────
+     INSTAGRAM
+────────────────────────────────────────────────── -->
+<section class="insta-section section">
+  <div class="container">
+    <div class="insta-head">
+      <div>
+        <div class="section-tag-line" data-reveal>Instagram</div>
+        <h2 class="section-big-title" data-reveal data-delay="1">
+          Fresh on the <span>feed</span>
+        </h2>
+      </div>
+      <div data-reveal data-delay="2">
+        <a href="https://www.instagram.com/minusgrocery/" target="_blank" class="btn-cta btn-cta-ghost">
+          Follow @minusgrocery →
+        </a>
+      </div>
+    </div>
+    <div class="insta-grid">
+      <a href="https://www.instagram.com/minusgrocery/" target="_blank" class="insta-tile" data-reveal data-delay="1">
+        <div class="insta-tile-em">🧊</div>
+        <div class="insta-tile-label">New Arrivals</div>
+        <div class="insta-tile-overlay">View on Instagram</div>
+      </a>
+      <a href="https://www.instagram.com/minusgrocery/" target="_blank" class="insta-tile" data-reveal data-delay="2">
+        <div class="insta-tile-em">🎁</div>
+        <div class="insta-tile-label">Gift Hampers</div>
+        <div class="insta-tile-overlay">View on Instagram</div>
+      </a>
+      <a href="https://www.instagram.com/minusgrocery/" target="_blank" class="insta-tile" data-reveal data-delay="3">
+        <div class="insta-tile-em">🥦</div>
+        <div class="insta-tile-label">Exotic Picks</div>
+        <div class="insta-tile-overlay">View on Instagram</div>
+      </a>
+      <a href="https://www.instagram.com/minusgrocery_vadodara/" target="_blank" class="insta-tile" data-reveal data-delay="4">
+        <div class="insta-tile-em">🍱</div>
+        <div class="insta-tile-label">Vadodara Store</div>
+        <div class="insta-tile-overlay">@minusgrocery_vadodara</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ──────────────────────────────────────────────────
+     BIG CTA
+────────────────────────────────────────────────── -->
+<section id="contact" class="cta-section section">
+  <div class="container cta-inner">
+    <div class="cta-eyebrow" data-reveal>Ready to Order?</div>
+    <h2 class="cta-headline" data-reveal data-delay="1">
+      Call us. We'll<br>handle the <em>rest.</em>
+    </h2>
+    <p class="cta-sub" data-reveal data-delay="2">
+      Free delivery. Cold chain packaging. 4,000+ products.
+      Just one call away.
+    </p>
+    <div class="cta-btns" data-reveal data-delay="3">
+      <a href="tel:+917698997000" class="btn-cta btn-cta-teal">📞 Anand: 76989 97000</a>
+      <a href="tel:+917874997000" class="btn-cta btn-cta-outline-white">📞 Vadodara: 78749 97000</a>
+    </div>
+  </div>
+</section>
+
+<!-- ──────────────────────────────────────────────────
+     FOOTER
+────────────────────────────────────────────────── -->
+<footer>
+  <div class="container">
+    <div class="footer-main">
+
+      <div class="footer-brand">
+        <img src="images/logo.svg" alt="Minus Grocery" width="140"/>
+        <p>A brand of PREHAM RETAILS LLP. Gujarat's most trusted frozen &amp; gourmet store, delivering 4000+ premium products with free home delivery.</p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/minusgrocery/" target="_blank" class="footer-social-btn" title="Instagram">📷</a>
+          <a href="https://www.instagram.com/minusgrocery_vadodara/" target="_blank" class="footer-social-btn" title="Instagram Vadodara">📸</a>
+          <a href="https://www.facebook.com/minusgrocery" target="_blank" class="footer-social-btn" title="Facebook">👍</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Navigate</div>
+        <div class="footer-col-links">
+          <a href="#home">Home</a>
+          <a href="#why">Why Minus</a>
+          <a href="#products">Products</a>
+          <a href="#about">About Us</a>
+          <a href="#locations">Stores</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Products</div>
+        <div class="footer-col-links">
+          <a href="#products">Frozen Foods</a>
+          <a href="#products">Gift Hampers</a>
+          <a href="#products">Beverages</a>
+          <a href="#products">Ready to Eat</a>
+          <a href="#products">Dairy &amp; Cheese</a>
+          <a href="#products">Exotic Veggies</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Contact Us</div>
+        <div class="footer-contact-row">
+          <span class="footer-contact-icon">📞</span>
+          <div class="footer-contact-text">
+            Anand: <a href="tel:+917698997000">+91 76989 97000</a><br>
+            V.V.Nagar: <a href="tel:+917574897000">+91 75748 97000</a><br>
+            Vadodara: <a href="tel:+917874997000">+91 78749 97000</a>
+          </div>
+        </div>
+        <div class="footer-contact-row">
+          <span class="footer-contact-icon">📍</span>
+          <div class="footer-contact-text">3 premium locations across Gujarat</div>
+        </div>
+        <div class="footer-contact-row">
+          <span class="footer-contact-icon">🕐</span>
+          <div class="footer-contact-text">Open Daily — 9 AM to 9 PM</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Minus Grocery | PREHAM RETAILS LLP. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Franchise</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating buttons -->
+<button class="scroll-top" title="Back to top">↑</button>
+<a href="https://wa.me/917698997000" target="_blank" class="whatsapp-btn" title="WhatsApp">💬</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
